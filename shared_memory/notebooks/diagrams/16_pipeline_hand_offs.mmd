@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    participant You
+    participant Ona as Ona (holds the plan)
+    participant Mara
+    participant Cole
+    participant Sam
+    participant Mem as Team memory
+    You->>Ona: Run the launch line: a plan of three stages
+    Ona->>Mara: stage 1 · confirm the offer
+    Mem-->>Mara: the Black Friday Sale record
+    Mara-->>Ona: the offer, in one line
+    Ona->>Cole: stage 2 · write the email (handed: Mara's line)
+    Mem-->>Cole: the record and the brand voice
+    Cole-->>Ona: the email
+    Ona->>Sam: stage 3 · check it (handed: Cole's email)
+    Mem-->>Sam: the record and the handbook
+    Sam-->>Ona: APPROVED
+    Note over Mara,Sam: The record came from memory each time. The draft came by hand-off.
+    Ona-->>You: one launch pack

@@ -1,0 +1,13 @@
+# Python 3.11 or 3.12. Install with: pip install -r requirements.txt
+#
+# The notebooks need MemoRizz 0.17.27 or later: readers of entity memory (policy={"writes": False})
+# and harnesses sharing a memory with a refine cycle arrived in that release.
+memorizz[ui,filesystem,mcp]>=0.17.27
+python-dotenv
+pandas
+httpx
+
+# To run the notebooks and save their outputs in place (tools/run_notebooks.py).
+ipykernel
+nbclient
+nbformat
