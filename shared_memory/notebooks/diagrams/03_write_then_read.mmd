@@ -1,0 +1,15 @@
+sequenceDiagram
+    autonumber
+    participant You
+    participant Mara
+    participant Mem as Shared memory
+    participant Sam
+    participant Cust as Customer
+    You->>Mara: The Black Friday Sale runs 22 to 26 November…
+    Mara->>Mem: upsert entity "Black Friday Sale"
+    Mem-->>Mara: saved
+    Note over Mem: One record. Nothing was sent to Cole or Sam.
+    Cust->>Sam: Are gift cards in the sale?
+    Sam->>Mem: what do we know about the sale?
+    Mem-->>Sam: Black Friday Sale record + handbook rule
+    Sam-->>Cust: No, houseplants and pots only.

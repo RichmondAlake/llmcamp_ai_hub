@@ -1,0 +1,13 @@
+# Keys
+.env
+
+# What the notebooks write beside themselves: the shared store, MemoRizz's settings for it
+# (approvals, the run ledger, connected apps) and the code workspace the harnesses edit.
+notebooks/fern_ember_store/
+notebooks/fern_ember_home/
+notebooks/fern_ember_shop/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

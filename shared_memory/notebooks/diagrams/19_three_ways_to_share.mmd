@@ -1,0 +1,16 @@
+flowchart LR
+    subgraph W1["Sequential hand-off"]
+        direction LR
+        a1[Mara]:::agent == "her result" ==> a2[Cole]:::agent == "his result" ==> a3[Sam]:::agent
+    end
+    subgraph W2["Blackboard"]
+        direction LR
+        b1[Mara]:::agent & b2[Cole]:::agent & b3[Sam]:::agent <--> bb[("one board<br/>everyone reads it<br/>everyone posts to it")]:::board
+    end
+    subgraph W3["Parallel, then merge"]
+        direction LR
+        c1[Mara]:::agent ==> c2[Cole]:::agent & c3[Sam]:::agent ==> c4["Mara<br/>merges"]:::agent
+    end
+    W1 ~~~ W2 ~~~ W3
+    classDef agent fill:#14171c,stroke:#6f7cff,color:#f2f4f7;
+    classDef board fill:#1a1408,stroke:#ffb454,color:#fff5e6;

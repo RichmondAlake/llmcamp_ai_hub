@@ -1,0 +1,10 @@
+flowchart LR
+    subgraph PLAN["The plan: four tasks, written by you"]
+        direction LR
+        O["offer<br/>Mara"]:::agent --> E["email<br/>Cole"]:::agent & A["answers<br/>Sam"]:::agent
+        E & A --> S["sign-off<br/>Mara"]:::agent
+    end
+    MEM[("Team memory<br/>fern-ember")]:::mem
+    MEM -. "every task reads it" .-> PLAN
+    classDef agent fill:#14171c,stroke:#6f7cff,color:#f2f4f7;
+    classDef mem fill:#0f2a1f,stroke:#3ddc97,color:#eafff5;

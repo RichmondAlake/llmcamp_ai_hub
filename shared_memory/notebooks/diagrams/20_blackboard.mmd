@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    participant You
+    participant Mara
+    participant Cole
+    participant Sam
+    participant Board as The launch board
+    participant Mem as Team memory
+    You->>Mara: your turn · confirm the offer
+    Board-->>Mara: the board so far (empty)
+    Mem-->>Mara: the Black Friday Sale record
+    Mara->>Board: posts the offer
+    You->>Cole: your turn · write the email
+    Board-->>Cole: the board so far (the offer)
+    Mem-->>Cole: the record and the brand voice
+    Cole->>Board: posts the email
+    You->>Sam: your turn · check the email
+    Board-->>Sam: the board so far (the offer, the email)
+    Mem-->>Sam: the record and the handbook
+    Sam->>Board: posts the check
+    Note over Mara,Sam: Nobody was handed anything. Each agent read the board.
